@@ -1,7 +1,7 @@
 <svg width="495" height="200" viewBox="0 0 495 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Actividad de los últimos 30 días de Alejandro Brito">
   <rect width="495" height="200" rx="14" fill="#0A0D14"/>
   <text x="25" y="36" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="17" font-weight="700" fill="#60A5FA">Actividad — últimos 30 días</text>
-  <text x="470" y="36" text-anchor="end" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="13" fill="#94A3B8"><tspan font-family="'Cascadia Code', Consolas, Menlo, monospace" font-weight="700" fill="#F1F5F9">122</tspan> contribuciones</text>
+  <text x="470" y="36" text-anchor="end" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="13" fill="#94A3B8"><tspan font-family="'Cascadia Code', Consolas, Menlo, monospace" font-weight="700" fill="#F1F5F9">124</tspan> contribuciones</text>
   <defs>
     <linearGradient id="activity-fill" x1="0" y1="62.0" x2="0" y2="150.0" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#2563EB" stop-opacity="0.45"/>
@@ -13,66 +13,72 @@
   <line x1="50" y1="150" x2="470" y2="150" stroke="#1E293B"/>
   <text x="42" y="153.5" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10" fill="#64748B">0</text>
   <line x1="50.0" y1="150" x2="50.0" y2="154" stroke="#1E293B"/>
-  <text x="50.0" y="168" text-anchor="start" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="11" fill="#64748B">31 oct</text>
+  <text x="50.0" y="168" text-anchor="start" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="11" fill="#64748B">1 nov</text>
   <line x1="267.2" y1="150" x2="267.2" y2="154" stroke="#1E293B"/>
-  <text x="267.2" y="168" text-anchor="middle" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="11" fill="#64748B">15 nov</text>
+  <text x="267.2" y="168" text-anchor="middle" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="11" fill="#64748B">16 nov</text>
   <line x1="470.0" y1="150" x2="470.0" y2="154" stroke="#1E293B"/>
-  <text x="470.0" y="168" text-anchor="end" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="11" fill="#64748B">29 nov</text>
-  <path d="M50.0,150.0 C52.4,150.0 59.7,150.0 64.5,150.0 C69.3,135.3 74.1,62.0 79.0,62.0 C83.8,62.0 88.6,136.6 93.4,150.0 C98.3,150.0 103.1,142.3 107.9,142.3 C112.8,142.3 117.6,150.0 122.4,150.0 C127.2,144.9 132.1,111.7 136.9,111.7 C141.7,111.7 146.6,143.6 151.4,150.0 C156.2,150.0 161.0,150.0 165.9,150.0 C170.7,143.6 175.5,112.4 180.3,111.7 C185.2,111.1 190.0,144.3 194.8,146.2 C199.7,148.1 204.5,129.0 209.3,123.2 C214.1,117.5 219.0,110.5 223.8,111.7 C228.6,113.0 233.4,124.5 238.3,130.9 C243.1,137.2 247.9,146.8 252.8,150.0 C257.6,150.0 262.4,150.0 267.2,150.0 C272.1,150.0 276.9,150.0 281.7,150.0 C286.6,143.6 291.4,111.7 296.2,111.7 C301.0,111.7 305.9,149.4 310.7,150.0 C315.5,150.0 320.3,118.8 325.2,115.6 C330.0,112.4 334.8,125.1 339.7,130.9 C344.5,136.6 349.3,146.8 354.1,150.0 C359.0,150.0 363.8,150.0 368.6,150.0 C373.4,146.2 378.3,133.4 383.1,127.0 C387.9,120.7 392.8,113.7 397.6,111.7 C402.4,109.8 407.2,111.7 412.1,115.6 C416.9,119.4 421.7,129.6 426.6,134.7 C431.4,139.8 436.2,143.6 441.0,146.2 C445.9,148.7 450.7,149.4 455.5,150.0 C460.3,150.0 467.6,150.0 470.0,150.0 L470.0,150.0 L50.0,150.0 Z" fill="url(#activity-fill)" opacity="0">
+  <text x="470.0" y="168" text-anchor="end" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="11" fill="#64748B">30 nov</text>
+  <path d="M50.0,150.0 C52.4,135.3 59.7,62.0 64.5,62.0 C69.3,62.0 74.1,136.6 79.0,150.0 C83.8,150.0 88.6,142.3 93.4,142.3 C98.3,142.3 103.1,150.0 107.9,150.0 C112.8,144.9 117.6,111.7 122.4,111.7 C127.2,111.7 132.1,143.6 136.9,150.0 C141.7,150.0 146.6,150.0 151.4,150.0 C156.2,143.6 161.0,112.4 165.9,111.7 C170.7,111.1 175.5,144.3 180.3,146.2 C185.2,148.1 190.0,129.0 194.8,123.2 C199.7,117.5 204.5,110.5 209.3,111.7 C214.1,113.0 219.0,124.5 223.8,130.9 C228.6,137.2 233.4,146.8 238.3,150.0 C243.1,150.0 247.9,150.0 252.8,150.0 C257.6,150.0 262.4,150.0 267.2,150.0 C272.1,143.6 276.9,111.7 281.7,111.7 C286.6,111.7 291.4,149.4 296.2,150.0 C301.0,150.0 305.9,118.8 310.7,115.6 C315.5,112.4 320.3,125.1 325.2,130.9 C330.0,136.6 334.8,146.8 339.7,150.0 C344.5,150.0 349.3,150.0 354.1,150.0 C359.0,146.2 363.8,133.4 368.6,127.0 C373.4,120.7 378.3,113.7 383.1,111.7 C387.9,109.8 392.8,111.7 397.6,115.6 C402.4,119.4 407.2,129.6 412.1,134.7 C416.9,139.8 421.7,143.6 426.6,146.2 C431.4,148.7 436.2,150.0 441.0,150.0 C445.9,150.0 450.7,146.8 455.5,146.2 C460.3,145.5 467.6,146.2 470.0,146.2 L470.0,150.0 L50.0,150.0 Z" fill="url(#activity-fill)" opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="1.2s" fill="freeze"/>
   </path>
-  <path d="M50.0,150.0 C52.4,150.0 59.7,150.0 64.5,150.0 C69.3,135.3 74.1,62.0 79.0,62.0 C83.8,62.0 88.6,136.6 93.4,150.0 C98.3,150.0 103.1,142.3 107.9,142.3 C112.8,142.3 117.6,150.0 122.4,150.0 C127.2,144.9 132.1,111.7 136.9,111.7 C141.7,111.7 146.6,143.6 151.4,150.0 C156.2,150.0 161.0,150.0 165.9,150.0 C170.7,143.6 175.5,112.4 180.3,111.7 C185.2,111.1 190.0,144.3 194.8,146.2 C199.7,148.1 204.5,129.0 209.3,123.2 C214.1,117.5 219.0,110.5 223.8,111.7 C228.6,113.0 233.4,124.5 238.3,130.9 C243.1,137.2 247.9,146.8 252.8,150.0 C257.6,150.0 262.4,150.0 267.2,150.0 C272.1,150.0 276.9,150.0 281.7,150.0 C286.6,143.6 291.4,111.7 296.2,111.7 C301.0,111.7 305.9,149.4 310.7,150.0 C315.5,150.0 320.3,118.8 325.2,115.6 C330.0,112.4 334.8,125.1 339.7,130.9 C344.5,136.6 349.3,146.8 354.1,150.0 C359.0,150.0 363.8,150.0 368.6,150.0 C373.4,146.2 378.3,133.4 383.1,127.0 C387.9,120.7 392.8,113.7 397.6,111.7 C402.4,109.8 407.2,111.7 412.1,115.6 C416.9,119.4 421.7,129.6 426.6,134.7 C431.4,139.8 436.2,143.6 441.0,146.2 C445.9,148.7 450.7,149.4 455.5,150.0 C460.3,150.0 467.6,150.0 470.0,150.0" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-        stroke-dasharray="866.5 866.5" stroke-dashoffset="866.5">
-    <animate attributeName="stroke-dashoffset" from="866.5" to="0" dur="1.8s" fill="freeze"/>
+  <path d="M50.0,150.0 C52.4,135.3 59.7,62.0 64.5,62.0 C69.3,62.0 74.1,136.6 79.0,150.0 C83.8,150.0 88.6,142.3 93.4,142.3 C98.3,142.3 103.1,150.0 107.9,150.0 C112.8,144.9 117.6,111.7 122.4,111.7 C127.2,111.7 132.1,143.6 136.9,150.0 C141.7,150.0 146.6,150.0 151.4,150.0 C156.2,143.6 161.0,112.4 165.9,111.7 C170.7,111.1 175.5,144.3 180.3,146.2 C185.2,148.1 190.0,129.0 194.8,123.2 C199.7,117.5 204.5,110.5 209.3,111.7 C214.1,113.0 219.0,124.5 223.8,130.9 C228.6,137.2 233.4,146.8 238.3,150.0 C243.1,150.0 247.9,150.0 252.8,150.0 C257.6,150.0 262.4,150.0 267.2,150.0 C272.1,143.6 276.9,111.7 281.7,111.7 C286.6,111.7 291.4,149.4 296.2,150.0 C301.0,150.0 305.9,118.8 310.7,115.6 C315.5,112.4 320.3,125.1 325.2,130.9 C330.0,136.6 334.8,146.8 339.7,150.0 C344.5,150.0 349.3,150.0 354.1,150.0 C359.0,146.2 363.8,133.4 368.6,127.0 C373.4,120.7 378.3,113.7 383.1,111.7 C387.9,109.8 392.8,111.7 397.6,115.6 C402.4,119.4 407.2,129.6 412.1,134.7 C416.9,139.8 421.7,143.6 426.6,146.2 C431.4,148.7 436.2,150.0 441.0,150.0 C445.9,150.0 450.7,146.8 455.5,146.2 C460.3,145.5 467.6,146.2 470.0,146.2" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        stroke-dasharray="867.1 867.1" stroke-dashoffset="867.1">
+    <animate attributeName="stroke-dashoffset" from="867.1" to="0" dur="1.8s" fill="freeze"/>
   </path>
-  <circle cx="79.0" cy="62.0" r="3.4" fill="#60A5FA" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.22s" dur="0.25s" fill="freeze"/>
+  <circle cx="64.5" cy="62.0" r="3.4" fill="#60A5FA" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.19s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="107.9" cy="142.3" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.44s" dur="0.25s" fill="freeze"/>
+  <circle cx="93.4" cy="142.3" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.41s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="136.9" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.56s" dur="0.25s" fill="freeze"/>
+  <circle cx="122.4" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.53s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="180.3" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.76s" dur="0.25s" fill="freeze"/>
+  <circle cx="165.9" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.73s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="194.8" cy="146.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.84s" dur="0.25s" fill="freeze"/>
+  <circle cx="180.3" cy="146.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.81s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="209.3" cy="123.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.25s" fill="freeze"/>
+  <circle cx="194.8" cy="123.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.87s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="223.8" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.94s" dur="0.25s" fill="freeze"/>
+  <circle cx="209.3" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.91s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="238.3" cy="130.9" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="0.99s" dur="0.25s" fill="freeze"/>
+  <circle cx="223.8" cy="130.9" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.96s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="296.2" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="1.18s" dur="0.25s" fill="freeze"/>
+  <circle cx="281.7" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.15s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="325.2" cy="115.6" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="1.35s" dur="0.25s" fill="freeze"/>
+  <circle cx="310.7" cy="115.6" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.32s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="339.7" cy="130.9" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.25s" fill="freeze"/>
+  <circle cx="325.2" cy="130.9" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.37s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="383.1" cy="127.0" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="1.53s" dur="0.25s" fill="freeze"/>
+  <circle cx="368.6" cy="127.0" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.50s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="397.6" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+  <circle cx="383.1" cy="111.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.55s" dur="0.25s" fill="freeze"/>
+  </circle>
+  <circle cx="397.6" cy="115.6" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="1.58s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="412.1" cy="115.6" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="1.61s" dur="0.25s" fill="freeze"/>
+  <circle cx="412.1" cy="134.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.63s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="426.6" cy="134.7" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="1.66s" dur="0.25s" fill="freeze"/>
+  <circle cx="426.6" cy="146.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.67s" dur="0.25s" fill="freeze"/>
   </circle>
-  <circle cx="441.0" cy="146.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="1.70s" dur="0.25s" fill="freeze"/>
+  <circle cx="455.5" cy="146.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.73s" dur="0.25s" fill="freeze"/>
   </circle>
-  <text x="470" y="188" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10" fill="#31415C">actualizado 2026-11-29</text>
+  <circle cx="470.0" cy="146.2" r="2.4" fill="#93C5FD" stroke="#0A0D14" stroke-width="1.2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.76s" dur="0.25s" fill="freeze"/>
+  </circle>
+  <text x="470" y="188" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10" fill="#31415C">actualizado 2026-11-30</text>
   <rect x="0.5" y="0.5" width="494" height="199" rx="13.5" stroke="#1E293B"/>
 </svg>
