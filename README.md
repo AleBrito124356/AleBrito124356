@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://alejandrobrito.dev/"><img src="assets/boton-web.webp" height="58" alt="Ver la web: alejandrobrito.dev"/></a>
-  <a href="mailto:alejandrobritoolivera@gmail.com"><img src="assets/boton-correo.webp" height="58" alt="Escríbeme por correo"/></a>
-  <a href="https://calendar.app.google/Qb1THt2nWN71pXG5A"><img src="assets/boton-agenda.webp" height="58" alt="Agenda una llamada de 30 minutos"/></a>
-  <a href="https://www.linkedin.com/in/alejandro-brito-olivera-4b7b4b231/"><img src="assets/boton-linkedin.webp" height="58" alt="LinkedIn"/></a>
+  <a href="https://alejandrobrito.dev/"><img src="assets/boton-web.webp" height="50" alt="Ver la web: alejandrobrito.dev"/></a>
+  <a href="mailto:alejandrobritoolivera@gmail.com"><img src="assets/boton-correo.webp" height="50" alt="Escríbeme por correo"/></a>
+  <a href="https://calendar.app.google/Qb1THt2nWN71pXG5A"><img src="assets/boton-agenda.webp" height="50" alt="Agenda una llamada de 30 minutos"/></a>
+  <a href="https://www.linkedin.com/in/alejandro-brito-olivera-4b7b4b231/"><img src="assets/boton-linkedin.webp" height="50" alt="LinkedIn"/></a>
 </p>
 
 <p align="center">
