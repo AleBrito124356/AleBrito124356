@@ -145,7 +145,7 @@ def ciudad(dias, W, H, semanas, largo, v, origen, alto, hueco, movil):
     alt = f"{miles(total)} contribuciones en GitHub en el último año. Racha más larga: {larga} días."
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
             f'aria-label="{alt}"><style>{css}</style><defs><radialGradient id="g" cx=".55" cy=".62" r=".7">'
-            f'<stop stop-color="#1d140b"/><stop offset=".55" stop-color="#0d0a08"/><stop offset="1" stop-color="#060608"/>'
+            f'<stop stop-color="#1b130a"/><stop offset=".5" stop-color="#0d0a08"/>'
             f'</radialGradient><radialGradient id="m" cx=".5" cy=".55" r=".58"><stop stop-color="#fff"/>'
             f'<stop offset="1" stop-color="#000"/></radialGradient><mask id="k"><rect width="{W}" height="{H}" fill="url(#m)"/>'
             f'</mask></defs><rect width="{W}" height="{H}" fill="url(#g)"/>'
