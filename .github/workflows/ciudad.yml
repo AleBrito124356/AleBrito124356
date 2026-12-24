@@ -1,0 +1,32 @@
+name: ciudad-del-ano
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ciudad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Levanta la ciudad con las contribuciones del último año
+        run: python3 scripts/ciudad.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Guarda si cambió
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ciudad.svg assets/ciudad-movil.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: actualiza la ciudad del año"
+            git pull --rebase
+            git push
+          fi
