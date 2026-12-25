@@ -3,9 +3,9 @@
   <text x="25" y="36" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="17" font-weight="700" fill="#60A5FA">Lenguajes más usados</text>
   <clipPath id="bar"><rect x="25" y="54" width="445.0" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.0" y="54" width="322.2" height="10" fill="#3572A5"/>
-    <rect x="346.2" y="54" width="53.4" height="10" fill="#e34c26"/>
-    <rect x="398.6" y="54" width="34.2" height="10" fill="#38BDF8"/>
+    <rect x="25.0" y="54" width="322.3" height="10" fill="#3572A5"/>
+    <rect x="346.3" y="54" width="53.4" height="10" fill="#e34c26"/>
+    <rect x="398.7" y="54" width="34.1" height="10" fill="#38BDF8"/>
     <rect x="431.8" y="54" width="25.0" height="10" fill="#f1e05a"/>
     <rect x="455.8" y="54" width="13.3" height="10" fill="#663399"/>
     <rect x="468.1" y="54" width="2.1" height="10" fill="#89e051"/>
@@ -27,7 +27,7 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.24s" fill="freeze"/>
     <circle cx="30" cy="147" r="5" fill="#38BDF8"/>
     <text x="45" y="152" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="13.5" fill="#CBD5E1">TypeScript</text>
-    <text x="200" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#64748B">7.5%</text>
+    <text x="200" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#64748B">7.4%</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.36s" fill="freeze"/>
@@ -47,6 +47,6 @@
     <text x="280" y="152" font-family="'Segoe UI', -apple-system, Ubuntu, Roboto, sans-serif" font-size="13.5" fill="#CBD5E1">Shell</text>
     <text x="435" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5" fill="#64748B">0.2%</text>
   </g>
-  <text x="470" y="188" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10" fill="#31415C">actualizado 2026-12-24</text>
+  <text x="470" y="188" text-anchor="end" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10" fill="#31415C">actualizado 2026-12-25</text>
   <rect x="0.5" y="0.5" width="494" height="199" rx="13.5" stroke="#1E293B"/>
 </svg>
